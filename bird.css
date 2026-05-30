@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+.game-box {
+    text-align: center;
+    margin-top: 30px;
+}
+
+canvas {
+    border: 2px solid black;
+    background-color: skyblue;
+}
